@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+ReactApp/node_modules/
+backend/node_modules/
+webapp/node_modules/
+
+# Environment variables - never commit these
+backend/.env
+.env
+
+# Expo
+ReactApp/.expo/
+ReactApp/dist/
+
+# Build outputs
+webapp/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# Claude memory
+.claude/
