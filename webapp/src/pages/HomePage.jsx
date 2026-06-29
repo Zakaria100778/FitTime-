@@ -142,7 +142,7 @@ export default function HomePage() {
           )}
         </div>
         <p style={{ fontSize: 13, color: 'var(--text-secondary)', marginBottom: 12 }}>
-          {selected.length === 0 ? 'Select one or more muscle groups' : `${selected.length} selected`}
+          {selected.length === 0 ? 'Tap to select one or more muscle groups (multiple allowed)' : `${selected.length} selected`}
         </p>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10 }}>
