@@ -51,6 +51,7 @@ function AppShell() {
   return (
     <div className="app-shell">
       <div className={showNav ? 'page-content' : ''} style={{ flex: showNav ? undefined : 1, overflowY: showNav ? undefined : 'auto' }}>
+      <main>
         <Routes>
           <Route path="/login" element={<LoginPage />} />
           <Route path="/register" element={<RegisterPage />} />
@@ -63,6 +64,7 @@ function AppShell() {
           <Route path="/settings" element={<ProtectedRoute><SettingsPage /></ProtectedRoute>} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
+        </main>
       </div>
       {showNav && <BottomNav />}
     </div>
