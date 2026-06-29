@@ -173,11 +173,8 @@ export default function HomePage() {
       </section>
 
       <button className="btn-primary" onClick={generate} disabled={loading || selected.length === 0} style={{ fontSize: 17, height: 56 }}>
-        {loading ? <><span className="spinner" /> Generating with AI...</> : <><Zap size={20} /> Generate Workout</>}
+        {loading ? <><span className="spinner" /> Generating...</> : <><Zap size={20} /> Generate Workout</>}
       </button>
-      <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 5, fontSize: 12, color: 'var(--text-muted)', marginTop: 10 }}>
-        <Sparkles size={13} /> Powered by AI — workouts tailored to your exact time
-      </p>
     </div>
   );
 }

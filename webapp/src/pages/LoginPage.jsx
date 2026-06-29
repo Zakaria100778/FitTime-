@@ -49,7 +49,7 @@ export default function LoginPage() {
         <div className="input-group">
           <Lock size={18} className="input-icon" />
           <input placeholder="Password" type={showPw ? 'text' : 'password'} value={password} onChange={e => setPassword(e.target.value)} autoComplete="current-password" />
-          <button type="button" className="eye-btn" onClick={() => setShowPw(v => !v)}>{showPw ? <EyeOff size={18} /> : <Eye size={18} />}</button>
+          <button type="button" className="eye-btn" aria-label={showPw ? "Hide password" : "Show password"} onClick={() => setShowPw(v => !v)}>{showPw ? <EyeOff size={18} /> : <Eye size={18} />}</button>
         </div>
 
         <div style={{ textAlign: 'right', marginBottom: 24, marginTop: -4 }}>
