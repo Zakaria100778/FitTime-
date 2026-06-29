@@ -105,7 +105,7 @@ export default function HomePage() {
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <button onClick={() => adjust(-5)} disabled={minutes <= 5} style={{
-            width: 48, height: 48, borderRadius: 24,
+            width: 56, height: 56, borderRadius: 28,
             background: 'var(--card)', border: '1px solid var(--border)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             cursor: minutes <= 5 ? 'not-allowed' : 'pointer',
@@ -122,7 +122,7 @@ export default function HomePage() {
           </div>
 
           <button onClick={() => adjust(5)} disabled={minutes >= 120} style={{
-            width: 48, height: 48, borderRadius: 24,
+            width: 56, height: 56, borderRadius: 28,
             background: 'var(--card)', border: '1px solid var(--border)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             cursor: minutes >= 120 ? 'not-allowed' : 'pointer',
